@@ -326,7 +326,7 @@ function listPage(posts, site) {
     '</a>').join('\n');
 
   const html = '<h1>What&rsquo;s new in the Data Manager</h1>\n' +
-    '<p class="summary">Short notes on what shipped, with the release each one landed in.</p>\n' +
+    '<p class="summary">Short notes on what changed, written for the people using it.</p>\n' +
     cards + '\n' +
     '<p style="margin-top:2rem"><a href="' + esc(site + '/index.json') + '">Feed (JSON)</a></p>';
 

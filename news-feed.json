@@ -1,6 +1,46 @@
 {
   "posts": [
     {
+      "slug": "share-a-project-with-a-group",
+      "date": "2026-11-20",
+      "category": "Collaboration",
+      "title": "Share a project with a group, not twenty people",
+      "summary": "A group holds the project role. Adding a colleague to a rotation becomes one membership change instead of one share per person.",
+      "html": "<p>Sharing a project meant naming every person who should see it, again for each new collaborator on the same rotation. When someone left, the share stayed behind under a name nobody was watching.</p><h2>A group holds the role</h2><p>A group can now be given a role on a project, and everyone in the group holds it. Adding or removing a person is a change to the group rather than a change to every project it is shared with.</p><p>You can create a group yourself, and its detail page is where members are added, a manager is appointed, or the group is renamed and dissolved. The groups your organisation maintains appear in the same place, marked as organisational.</p><h2>The two kinds of group are kept apart</h2><p><strong>My Groups</strong> lists what you own separately from what you merely belong to, because the two rarely need the same kind of attention. A group you own can be managed; a group you belong to can be left.</p><h2>Changing a share is one click</h2><p>The <strong>Access</strong> page of a project lists the groups shared with it beside the people. A role can be changed there, or the share withdrawn, and a withdrawal takes effect at the next check rather than after a support request.</p><h2>Where to find it</h2><p><strong>Groups</strong> now sits beside <strong>Projects</strong> and <strong>Settings</strong> at the top. A project&rsquo;s <strong>Access</strong> page shows who and which groups hold what.</p>"
+    },
+    {
+      "slug": "datasets-keep-up-with-the-repository",
+      "date": "2026-11-06",
+      "category": "Data and repositories",
+      "title": "Datasets you link now keep up with the repository",
+      "summary": "Connect a dataset once, then synchronise it. A new version on the repository arrives with a fresh shareable link, and the project hears once.",
+      "html": "<p>A dataset that stays in an institutional repository can be linked to a project, but until now the link was a photograph: whatever the repository said on the day it was connected, and no sign of what it says today.</p><h2>Synchronise, do not reconnect</h2><p>Each linked dataset has a <strong>Sync</strong> control, and the list has <strong>Sync All</strong>. Synchronising reads the record on the repository and follows it to its latest published version, so the title, version, publication date and identifier are brought up to date. For an access-restricted record, a fresh shareable link is created for the new version before the old one stops working.</p><p>A dataset that has not moved is reported as up to date rather than rewritten. A dataset that cannot be reached says why: the repository is not connected, the token does not admit this record, the record is gone, or only its owner may refresh the link.</p><h2>Everyone hears about it once</h2><p>One synchronisation sends one mail to the project&rsquo;s members listing what moved, rather than one mail per record. Linking and unlinking a dataset notify the same way.</p><h2>Where to find it</h2><p>A project&rsquo;s <strong>Datasets</strong> page, where every linked record is listed with its access level, version and last synchronisation.</p>"
+    },
+    {
+      "slug": "your-own-repository-token",
+      "date": "2026-10-24",
+      "category": "Data and repositories",
+      "title": "A restricted dataset opens with your own token",
+      "summary": "A record the repository has not made public is reachable once you connect your account to it. The token is encrypted, yours, and revocable.",
+      "html": "<p>Not every published dataset is open. A restricted record is readable only to the person or institution the repository has granted access to, and the repository has no idea who you are when you arrive from the Data Manager.</p><h2>Connect your account, once</h2><p><strong>Settings</strong> &rarr; <strong>External Providers</strong> connects your Data Manager account to a repository you already hold an account with, using a personal access token you generate there. From then on a search made from the Data Manager carries your token, so a restricted record appears in your results and opens through a link the repository accepts.</p><p>The token is encrypted at rest, is used only to read what you could read yourself, and is never shared with anyone else on the project. <strong>Disconnect</strong> withdraws it, and syncing a restricted dataset without a connection says so instead of failing quietly.</p><h2>Where to find it</h2><p><strong>Settings</strong> &rarr; <strong>External Providers</strong> lists each configured repository, whether your connection to it is working, and since when. The dataset search tells you when the reason for an empty result is a missing connection.</p>"
+    },
+    {
+      "slug": "a-face-on-the-names",
+      "date": "2026-10-03",
+      "category": "Collaboration",
+      "title": "A face on the names you work with",
+      "summary": "Upload a picture from your profile, or on a group you manage. Without one you get a generated placeholder, never an empty square.",
+      "html": "<p>In a shared-with list, a collaborator picker or a group roster, everyone was letters: the same grey initials at a size too small to read. A project shared with a group looked exactly like a project shared with one person.</p><h2>Pictures, where the names are</h2><p>You can upload a picture from your profile, and a group you manage can have one too, so a group shared onto a project reads as that group rather than as an abbreviation of it. The picture appears wherever the name does: project cards, access lists, group rosters.</p><p>Without a picture you get a generated placeholder derived from the name, so nothing renders as an empty square and a list of names is still scannable. A picture is removed again from the menu on your avatar.</p><h2>Where to find it</h2><p><strong>Settings</strong> &rarr; <strong>Profile</strong> for your own; a group&rsquo;s detail page for the group&rsquo;s.</p>"
+    },
+    {
+      "slug": "every-list-has-an-address",
+      "date": "2026-09-19",
+      "category": "Data Manager",
+      "title": "Every list now has an address you can send",
+      "summary": "Page, filter and sort live in the address bar. Back and forward work, a reload lands where you were, and a colleague opens exactly what you saw.",
+      "html": "<p>Lists used to be endless: they kept loading as you scrolled, what you had filtered survived only until you pressed Back, and a filtered view could not be handed to anyone.</p><h2>Pages, not a scroll</h2><p>Projects, measurements and raw data are now paged lists on a page of their own. You choose how many rows at a time and step through them, and the list states where you are: page X of Y, and how many there are in total.</p><h2>The address is the state</h2><p>Page, page size, filter and sort are written into the address as you change them, so Back returns to the previous view rather than leaving the page, a reload lands where you were, and the address can be pasted into a ticket or a mail. Whoever follows it sees that list, not a generic one.</p><p>A selection survives a page change on the measurement and raw data lists, so a bulk action reaches across pages instead of stopping at the boundary.</p><h2>Where to find it</h2><p>Wherever a list appears. Nothing needs to be switched on.</p>"
+    },
+    {
       "slug": "spike-published-without-a-release",
       "date": "2026-11-30",
       "release": "1.21",
