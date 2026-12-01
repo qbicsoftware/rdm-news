@@ -1,0 +1,16 @@
+{
+  "name": "rdm-news",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Published news feed and static pages for the Data Manager",
+  "scripts": {
+    "check:feed": "node tools/check-feed.js",
+    "build": "node tools/build.js",
+    "check:links": "node tools/check-links.js --dir dist --base-url \"$(node -p \"require('./site.json').baseUrl\")\"",
+    "check": "npm run check:feed && npm run build && npm run check:links",
+    "serve": "npm run build && node tools/serve.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

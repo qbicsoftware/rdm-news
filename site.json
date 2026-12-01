@@ -1,0 +1,19 @@
+{
+  "_comment": [
+    "The one place the published address is written down. Every canonical link,",
+    "og:url, sitemap entry and the feed the application fetches is derived from",
+    "baseUrl, so they cannot disagree.",
+    "",
+    "baseUrl MUST be the address a person actually shares. A preview card pointing",
+    "at anything else is cached by the crawler and cannot be taken back, which is",
+    "why the build fails rather than falling back to a placeholder.",
+    "",
+    "This is a GitHub Pages *project* site, so the path segment is required: the",
+    "site is served from /rdm-news/, not from the domain root. The build",
+    "derives every internal link from this, so moving the site means changing this",
+    "line and nothing else."
+  ],
+  "baseUrl": "https://qbicsoftware.github.io/rdm-news",
+  "feed": "news-feed.json",
+  "appUrl": "https://data.qbic.uni-tuebingen.de/"
+}
