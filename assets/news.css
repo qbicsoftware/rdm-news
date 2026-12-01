@@ -1,0 +1,44 @@
+:root {
+  --ink: #192838;
+  /* Muted and link tones are the measured ones: #5a6572 clears 5.93:1 on white,
+     #0b62d6 clears 5.63:1. The theme's own tertiary token reaches only 2.96:1. */
+  --ink-muted: #5a6572;
+  --link: #0b62d6;
+  --rule: #dbe1e8;
+  --shade: #f6f8fa;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  /* System fonts only: served from a static host, this page must not wait on a
+     font request to become readable. */
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: var(--ink);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+.wrap { max-width: 42rem; margin: 0 auto; padding: 2rem 1.25rem 4rem; }
+header.site { border-bottom: 1px solid var(--rule); }
+header.site .wrap { padding-block: 1rem; display: flex; justify-content: space-between; gap: 1rem; align-items: baseline; }
+header.site a { color: var(--ink); text-decoration: none; font-weight: 600; }
+header.site nav { display: flex; gap: 1.25rem; }
+header.site nav a { font-weight: 400; color: var(--link); font-size: 0.95rem; }
+.meta { display: flex; gap: 0.75rem; font-size: 0.875rem; color: var(--ink-muted); }
+.meta > * + *::before { content: ''; display: inline-block; width: 1px; height: 0.9em; margin-right: 0.75rem; background: var(--rule); vertical-align: -0.1em; }
+h1 { font-size: clamp(1.75rem, 4vw, 2.4rem); line-height: 1.15; letter-spacing: -0.02em; margin: 0.5rem 0 0.75rem; }
+.summary { font-size: 1.15rem; color: var(--ink-muted); margin: 0 0 2rem; }
+article :is(p, ul, ol, blockquote, figure, table) { margin-block: 0 1rem; }
+article :is(h2, h3, h4) { margin-block: 1.75rem 0.5rem; font-size: 1.05rem; }
+article ul, article ol { padding-left: 1.25rem; }
+article blockquote { margin-inline: 0; padding-left: 1rem; border-left: 2px solid var(--rule); color: var(--ink-muted); }
+article code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.92em; background: var(--shade); padding: 0.1em 0.3em; border-radius: 3px; }
+article pre { overflow-x: auto; padding: 0.75rem 1rem; background: var(--shade); border-radius: 6px; }
+article img { max-width: 100%; height: auto; }
+article a, a { color: var(--link); }
+.card { display: block; padding: 1.25rem 0; border-top: 1px solid var(--rule); text-decoration: none; color: inherit; }
+.card:first-of-type { border-top: 0; }
+.card h2 { margin: 0.25rem 0 0.4rem; font-size: 1.15rem; line-height: 1.3; }
+.card p { margin: 0; color: var(--ink-muted); }
+.card:hover h2 { text-decoration: underline; text-underline-offset: 0.15em; }
+footer.site { border-top: 1px solid var(--rule); margin-top: 3rem; padding-top: 1.25rem; font-size: 0.875rem; color: var(--ink-muted); }
+nav.pager { display: flex; justify-content: space-between; gap: 1rem; margin-top: 2.5rem; padding-top: 1.25rem; border-top: 1px solid var(--rule); font-size: 0.95rem; }

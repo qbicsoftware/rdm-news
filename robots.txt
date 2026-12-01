@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://qbicsoftware.github.io/rdm-news/sitemap.xml
