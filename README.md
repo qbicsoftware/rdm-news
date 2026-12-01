@@ -118,17 +118,21 @@ publishing uncarded entries.
 | Trigger | What happens |
 |---|---|
 | pull request | validate the feed, build, check every internal link. Publishes nothing |
-| merge to `main` | the same, then deploy the built site to GitHub Pages |
+| merge to `main` | the same, then push the built site to the `gh-pages` branch, which Pages serves |
 
-One repository setting is needed, once: **Settings → Pages → Source = "GitHub
-Actions"**. There is no branch to select and no `gh-pages` branch to create — the
-built site is uploaded as an artifact and Pages serves it. That is why the
-Actions flow is used here instead of the branch flow: the branch flow requires a
-`gh-pages` branch to exist before it can be chosen, so a brand-new repository
-would need its first deploy done by hand.
+One repository setting is needed, once: **Settings → Pages → Source = "Deploy
+from a branch" → `gh-pages` → `/`**.
 
-Nothing is committed back to the repository by CI. A published page exists only
-in the deployed artifact.
+The `gh-pages` branch is **machine-owned and orphaned**. It shares no history with
+`main`, and every publish replaces it with a single fresh commit. So:
+
+- never edit it by hand — the next publish discards the edit;
+- never merge `main` into it — the merge is discarded too;
+- to change what is published, change `news-feed.json` on `main` and merge.
+
+Rewriting the branch as one commit each time is deliberate: it keeps the
+repository from growing by a whole copy of the site per announcement, and means
+nothing stale can survive a publish.
 
 The link check is not ceremony. This site was once built with root-absolute links
 while served from a subdirectory: every page rendered, and the stylesheet and
