@@ -118,14 +118,23 @@ publishing uncarded entries.
 | Trigger | What happens |
 |---|---|
 | pull request | validate the feed, build, check every internal link. Publishes nothing |
-| merge to `main` | the same, then push the generated site to `gh-pages` |
+| merge to `main` | the same, then deploy the built site to GitHub Pages |
 
-The `gh-pages` branch is machine-owned. Never commit to it by hand — the next
-build overwrites it.
+One repository setting is needed, once: **Settings → Pages → Source = "GitHub
+Actions"**. There is no branch to select and no `gh-pages` branch to create — the
+built site is uploaded as an artifact and Pages serves it. That is why the
+Actions flow is used here instead of the branch flow: the branch flow requires a
+`gh-pages` branch to exist before it can be chosen, so a brand-new repository
+would need its first deploy done by hand.
+
+Nothing is committed back to the repository by CI. A published page exists only
+in the deployed artifact.
 
 The link check is not ceremony. This site was once built with root-absolute links
 while served from a subdirectory: every page rendered, and the stylesheet and
-every preview card 404'd. Generating the files looked like success.
+every preview card 404'd. Generating the files looked like success. A build step
+that only produces files cannot notice that, so the check resolves every link
+from the address its page is actually served at.
 
 ## Local use
 
