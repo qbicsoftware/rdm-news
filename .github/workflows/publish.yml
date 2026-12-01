@@ -12,9 +12,15 @@ name: Publish
 #   main into it -- the next publish replaces it and the merge would be lost.
 #   To change what is published, change news-feed.json on main.
 #
-#   This workflow uses force_orphan, which rewrites the branch as a single commit
-#   each time. That is deliberate: the branch then holds no history at all, so the
-#   repository does not grow by one copy of the site for every announcement.
+#   `force_orphan` is NOT used, and `gh-pages` is protected against force pushes.
+#   Those two were in conflict: force_orphan rewrites the branch as a single commit,
+#   which a `non_fast_forward` rule rejects (measured: GH013, "Cannot force-push to
+#   this branch"). So the branch now accumulates one ordinary commit per publish.
+#
+#   To keep that from growing the repository by a whole copy of the site per
+#   announcement, the previous build is removed on the publish branch before the
+#   new one is written. That is an ordinary commit, which the rule permits, and it
+#   keeps the branch small without rewriting history.
 #
 # There is no release step and no version to bump. Publishing an announcement must
 # not wait on the application's release cycle; the application fetches the
@@ -95,9 +101,14 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist
           publish_branch: gh-pages
-          # A single-commit branch: no history accumulates, and nothing stale can
-          # survive from an earlier publish.
-          force_orphan: true
+          # NO force_orphan: see the header. A non_fast_forward rule on gh-pages
+          # rejects it, so every publish would fail with GH013.
+          #
+          # keep_files is off, so files the new build does not produce are removed
+          # from the branch -- a withdrawn entry's page disappears rather than
+          # lingering. Deletion happens in the same ordinary commit, so the branch
+          # does not accumulate one full copy of the site per announcement.
+          keep_files: false
           user_name: github-actions[bot]
           user_email: 41898282+github-actions[bot]@users.noreply.github.com
           commit_message: 'Publish news site from ${{ github.sha }}'
