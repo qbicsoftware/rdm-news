@@ -12,44 +12,65 @@
       "category": "Data Manager"
     },
     {
+      "slug": "share-a-project-with-a-group",
+      "date": "2026-11-20",
+      "category": "Collaboration",
+      "title": "Share a project with a group, not twenty people",
+      "summary": "A group holds the project role. Adding a colleague to a rotation becomes one membership change instead of one share per person.",
+      "html": "<p>Sharing a project meant naming every person who should see it, again for each new collaborator on the same rotation. When someone left, the share stayed behind under a name nobody was watching.</p><h2>A group holds the role</h2><p>A group can now be given a role on a project, and everyone in the group holds it. Adding or removing a person is a change to the group rather than a change to every project it is shared with.</p><p>You can create a group yourself, and its detail page is where members are added, a manager is appointed, or the group is renamed and dissolved. The groups your organisation maintains appear in the same place, marked as organisational.</p><h2>The two kinds of group are kept apart</h2><p><strong>My Groups</strong> lists what you own separately from what you merely belong to, because the two rarely need the same kind of attention. A group you own can be managed; a group you belong to can be left.</p><h2>Changing a share is one click</h2><p>The <strong>Access</strong> page of a project lists the groups shared with it beside the people. A role can be changed there, or the share withdrawn, and a withdrawal takes effect at the next check rather than after a support request.</p><p>A project card no longer shows an anonymous stack of faces. It names the groups it is shared with, and expanding it states who and which groups hold what.</p><h2>Where to find it</h2><p><strong>Groups</strong> now sits beside <strong>Projects</strong> and <strong>Settings</strong> at the top.</p>",
+      "draft": true
+    },
+    {
+      "slug": "datasets-keep-up-with-the-repository",
+      "date": "2026-11-06",
+      "category": "Data and repositories",
+      "title": "Datasets you link now keep up with the repository",
+      "summary": "Connect a dataset once, then synchronise it. A new version on the repository arrives with a fresh shareable link, and the project hears once.",
+      "html": "<p>A dataset that stays in an institutional repository can be linked to a project, but until now the link was a photograph: whatever the repository said on the day it was connected, and no sign of what it says today.</p><h2>Synchronise, do not reconnect</h2><p>Each linked dataset has a <strong>Sync</strong> control, and the list has <strong>Sync All</strong>. Synchronising reads the record on the repository and follows it to its latest published version, so the title, version, publication date and identifier are brought up to date. For an access-restricted record, a fresh shareable link is created for the new version before the old one stops working.</p><p>A dataset that has not moved is reported as up to date rather than rewritten. A dataset that cannot be reached says why: the repository is not connected, the token does not admit this record, the record is gone, or only its owner may refresh the link.</p><h2>Everyone hears about it once</h2><p>One synchronisation sends one mail to the project&rsquo;s members listing what moved, rather than one mail per record. Linking and unlinking a dataset notify the same way.</p><h2>Where to find it</h2><p>A project&rsquo;s <strong>Datasets</strong> page, where every linked record is listed with its access level, version and last synchronisation.</p>",
+      "draft": true
+    },
+    {
+      "slug": "your-own-repository-token",
+      "date": "2026-10-24",
+      "category": "Data and repositories",
+      "title": "A restricted dataset opens with your own token",
+      "summary": "A record the repository has not made public is reachable once you connect your account to it. The token is encrypted, yours, and revocable.",
+      "html": "<p>Not every published dataset is open. A restricted record is readable only to the person or institution the repository has granted access to, and the repository has no idea who you are when you arrive from the Data Manager.</p><h2>Connect your account, once</h2><p><strong>Settings</strong> &rarr; <strong>External Providers</strong> connects your Data Manager account to a repository you already hold an account with, using a personal access token you generate there. From then on a search made from the Data Manager carries your token, so a restricted record appears in your results and opens through a link the repository accepts.</p><p>The token is encrypted at rest, is used only to read what you could read yourself, and is never shared with anyone else on the project. <strong>Disconnect</strong> withdraws it, and syncing a restricted dataset without a connection says so instead of failing quietly.</p><h2>Where to find it</h2><p><strong>Settings</strong> &rarr; <strong>External Providers</strong> lists each configured repository, whether your connection to it is working, and since when. The dataset search tells you when the reason for an empty result is a missing connection.</p>",
+      "draft": true
+    },
+    {
+      "slug": "a-face-on-the-names",
+      "date": "2026-10-03",
+      "category": "Collaboration",
+      "title": "A face on the names you work with",
+      "summary": "Upload a picture from your profile, or on a group you manage. Without one you get a generated placeholder, never an empty square.",
+      "html": "<p>In a shared-with list, a collaborator picker or a group roster, everyone was letters: the same grey initials at a size too small to read. A project shared with a group looked exactly like a project shared with one person.</p><h2>Pictures, where the names are</h2><p>You can upload a picture from your profile, and a group you manage can have one too, so a group shared onto a project reads as that group rather than as an abbreviation of it. The picture appears wherever the name does: project cards, access lists, group rosters.</p><p>Without a picture you get a generated placeholder derived from the name, so nothing renders as an empty square and a list of names is still scannable. A picture is removed again from the menu on your avatar.</p><h2>Where to find it</h2><p><strong>Settings</strong> &rarr; <strong>Profile</strong> for your own; a group&rsquo;s detail page for the group&rsquo;s.</p>",
+      "draft": true
+    },
+    {
+      "slug": "every-list-has-an-address",
+      "date": "2026-09-19",
+      "category": "Data Manager",
+      "title": "Every list now has an address you can send",
+      "summary": "Page, filter and sort live in the address bar. Back and forward work, a reload lands where you were, and a colleague opens exactly what you saw.",
+      "html": "<p>Lists used to be endless: they kept loading as you scrolled, what you had filtered survived only until you pressed Back, and a filtered view could not be handed to anyone.</p><h2>Pages, not a scroll</h2><p>Projects, measurements and raw data are now paged lists on a page of their own. You choose how many rows at a time and step through them, and the list states where you are: page X of Y, and how many there are in total.</p><h2>The address is the state</h2><p>Page, page size, filter and sort are written into the address as you change them, so Back returns to the previous view rather than leaving the page, a reload lands where you were, and the address can be pasted into a ticket or a mail. Whoever follows it sees that list, not a generic one.</p><p>A selection survives a page change on the measurement and raw data lists, so a bulk action reaches across pages instead of stopping at the boundary.</p><h2>Where to find it</h2><p>Wherever a list appears. Nothing needs to be switched on.</p>",
+      "draft": true
+    },
+    {
       "slug": "pinned-projects",
-      "date": "2026-02-14",
-      "release": "1.20",
+      "date": "2026-09-17",
+      "category": "Projects",
       "title": "Pin the projects you work on every day",
-      "summary": "Six projects, one row, no search. Pinning keeps your current projects at the top of the overview.",
-      "url": "https://qbicsoftware.github.io/rdm-news/pinned-projects/",
-      "html": "<p>The project list has grown long enough that finding the same three projects every morning became work. You can now pin up to six projects; they appear in a row above the list, most recently pinned first.</p><p>Pin a project from the pin control on its card. Removing the pin takes the project out of the row. A seventh pin is refused and tells you the limit, instead of silently doing nothing.</p><h3>Where to find it</h3><p>Open <code>Projects</code> and look above the list controls.</p>",
-      "category": "Projects"
-    },
-    {
-      "slug": "associated-datasets",
-      "date": "2026-01-27",
-      "release": "1.19",
-      "title": "Datasets that stay in their repository",
-      "summary": "Link a dataset held in an institutional repository to your project, and it shows up where the project data lives.",
-      "url": "https://qbicsoftware.github.io/rdm-news/associated-datasets/",
-      "html": "<p>Not every dataset belongs in the Data Manager. Large raw archives often stay in an institutional repository, and until now the link between them and the project existed only in email.</p><p>You can now associate such a dataset with a project: the Data Manager keeps the identifier, the access conditions and the synchronisation state, and points you to the repository for the files themselves.</p>",
-      "category": "Data and repositories"
-    },
-    {
-      "slug": "project-sharing",
-      "date": "2026-01-12",
-      "release": "1.19",
-      "title": "Share a project without sharing your account",
-      "summary": "Project roles decide who reads, writes and downloads. Invite collaborators from the project itself.",
-      "url": "https://qbicsoftware.github.io/rdm-news/project-sharing/",
-      "html": "<p>Collaborators can now be added to a project with a role: read, write or download access, or full project management. Roles are visible in one roster, and changing a role takes effect immediately.</p><p>Removing yourself from a project you manage is possible as well — you no longer need an administrator for that.</p>",
-      "category": "Collaboration"
+      "summary": "Six projects, one row, above the list. Pinning keeps the projects you are actually working on where you can reach them.",
+      "html": "<p>The project list has grown long enough that finding the same three projects every morning became work. A search you repeat daily is not a feature; it is a chore with a keyboard.</p><h2>Six projects, one row</h2><p>Pin up to six projects and they appear as a row above the list, most recently pinned first. The row is yours alone: a pin is a note to yourself, and it never grants or reveals a project you could not already open.</p><p>The row stays put while you search, sort or page the list below, so it works as a shelf rather than as part of the results.</p><h2>Pinning and unpinning</h2><p>Every project card has a menu in its top-right corner offering either <strong>Pin project</strong> or <strong>Unpin project</strong>, depending on what you have done. A pinned card also shows a small pin next to that menu. Each card in the pinned row carries the same menu, so a project can be taken off the shelf without hunting for it again.</p><p>A seventh pin is refused and says so: <em>&ldquo;You can pin up to 6 projects. Unpin one to pin another.&rdquo;</em> Nothing you pinned before is quietly dropped to make room.</p><h2>When a project moves out of reach</h2><p>If you lose access to a project you pinned, its card stays where it was and is marked <strong>No access</strong>, showing the code and title it had when you pinned it. It stays removable, so a project you can no longer open cannot hold one of your six places forever.</p><h2>Where to find it</h2><p>Open <strong>Projects</strong> and look above the list controls. If you have pinned nothing, the row is not there at all, and the page is exactly what it was before.</p>"
     },
     {
       "slug": "sample-batch-upload",
-      "date": "2025-12-08",
-      "release": "1.18",
-      "title": "Register a sample batch from one spreadsheet",
-      "summary": "Upload the XLSX you already keep, map its columns once, and register the whole batch.",
-      "url": "https://qbicsoftware.github.io/rdm-news/sample-batch-upload/",
-      "html": "<p>Sample registration accepts an XLSX file directly: you map the spreadsheet's columns to the expected sample metadata, see the parsed rows before anything is written, and register the batch in one step.</p>",
-      "category": "Sample registration"
+      "date": "2026-02-20",
+      "category": "Sample registration",
+      "title": "Register a run of samples from one spreadsheet",
+      "summary": "Upload the sheet you already keep, check the parsed rows, and register the whole run at once instead of one sample at a time.",
+      "html": "<p>Registering a plate of samples by hand meant retyping values that already existed in a spreadsheet, and every retyped column is a place to introduce a mistake.</p><h2>The sheet is the input</h2><p>Sample registration accepts a spreadsheet directly. You download the template for the kind of sample you are registering, fill it in the way you already keep your records, and upload it. Its columns are matched to the sample metadata the Data Manager expects, so a sheet that does not fit says which column is missing or wrong rather than registering half a batch.</p><p>You see the parsed rows before anything is written. Nothing is registered until you confirm, so a misread column is caught while it is still a sheet on your screen.</p><h2>Batch is a column, not a step</h2><p>Samples are registered inside the experiment they belong to, and the batch a sample came from is one of its columns. There is no separate batch to create first and no batch to keep in step afterwards.</p><h2>Editing and removing work the same way</h2><p>Select the samples in the list, download a pre-filled sheet of exactly those rows, change what needs changing, and upload it back. Removing samples is the same selection and a single action.</p><h2>Where to find it</h2><p>Inside a project, open an experiment and choose <strong>Samples</strong>. Registration, export, edit and delete all live there.</p>"
     }
   ]
 }
