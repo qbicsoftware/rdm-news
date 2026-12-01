@@ -15,5 +15,5 @@
   ],
   "baseUrl": "https://qbicsoftware.github.io/rdm-news",
   "feed": "news-feed.json",
-  "appUrl": "https://data.qbic.uni-tuebingen.de/"
+  "appUrl": "https://rdm.qbic.uni-tuebingen.de/"
 }
