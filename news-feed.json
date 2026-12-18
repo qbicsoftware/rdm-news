@@ -59,7 +59,7 @@
       "draft": true
     },
     {
-      "slug": "project-pinning",
+      "slug": "pinned-projects",
       "date": "2026-10-08",
       "release": "1.19.0",
       "category": "Projects",
@@ -94,15 +94,6 @@
       "title": "Every list now has an address you can send",
       "summary": "Page, filter and sort live in the address bar. Back and forward work, a reload lands where you were, and a colleague opens exactly what you saw.",
       "html": "<p>Lists used to be endless: they kept loading as you scrolled, what you had filtered survived only until you pressed Back, and a filtered view could not be handed to anyone.</p><h2>Pages, not a scroll</h2><p>Projects, measurements and raw data are now paged lists on a page of their own. You choose how many rows at a time and step through them, and the list states where you are: page X of Y, and how many there are in total.</p><h2>The address is the state</h2><p>Page, page size, filter and sort are written into the address as you change them, so Back returns to the previous view rather than leaving the page, a reload lands where you were, and the address can be pasted into a ticket or a mail. Whoever follows it sees that list, not a generic one.</p><p>A selection survives a page change on the measurement and raw data lists, so a bulk action reaches across pages instead of stopping at the boundary.</p><h2>Where to find it</h2><p>Wherever a list appears. Nothing needs to be switched on.</p>",
-      "draft": true
-    },
-    {
-      "slug": "pinned-projects",
-      "date": "2026-09-17",
-      "category": "Projects",
-      "title": "Pin the projects you work on every day",
-      "summary": "Six projects, one row, above the list. Pinning keeps the projects you are actually working on where you can reach them.",
-      "html": "<p>The project list has grown long enough that finding the same three projects every morning became work. A search you repeat daily is not a feature; it is a chore with a keyboard.</p><h2>Six projects, one row</h2><p>Pin up to six projects and they appear as a row above the list, most recently pinned first. The row is yours alone: a pin is a note to yourself, and it never grants or reveals a project you could not already open.</p><p>The row stays put while you search, sort or page the list below, so it works as a shelf rather than as part of the results.</p><h2>Pinning and unpinning</h2><p>Every project card has a menu in its top-right corner offering either <strong>Pin project</strong> or <strong>Unpin project</strong>, depending on what you have done. A pinned card also shows a small pin next to that menu. Each card in the pinned row carries the same menu, so a project can be taken off the shelf without hunting for it again.</p><p>A seventh pin is refused and says so: <em>&ldquo;You can pin up to 6 projects. Unpin one to pin another.&rdquo;</em> Nothing you pinned before is quietly dropped to make room.</p><h2>When a project moves out of reach</h2><p>If you lose access to a project you pinned, its card stays where it was and is marked <strong>No access</strong>, showing the code and title it had when you pinned it. It stays removable, so a project you can no longer open cannot hold one of your six places forever.</p><h2>Where to find it</h2><p>Open <strong>Projects</strong> and look above the list controls. If you have pinned nothing, the row is not there at all, and the page is exactly what it was before.</p>",
       "draft": true
     },
     {
