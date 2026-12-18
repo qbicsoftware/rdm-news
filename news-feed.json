@@ -1,6 +1,26 @@
 {
   "posts": [
     {
+      "slug": "orcid-login-discontinued",
+      "date": "2026-12-18",
+      "release": "1.21.0",
+      "category": "Security",
+      "title": "ORCID login discontinued until further notice",
+      "summary": "Signing in with ORCID is no longer available following the introduction of two-factor authentication.",
+      "html": "<p>Following the recent <a href=\"https://uni-tuebingen.de/en/facilities/zentrum-fuer-datenverarbeitung/it-security-incident/\">IT security incident at the University of Tübingen</a>, we introduced <a href=\"https://qbicsoftware.github.io/rdm-news/mfa-introduction/\">two-factor authentication</a> to better protect your account and research data.</p><p>Unfortunately, as we cannot ensure that two-factor authentication is enabled and enforced when signing in via ORCID, we have decided to <strong>discontinue ORCID-based login until further notice</strong>.</p><p>If you currently access the Data Manager via ORCID, you will need to set up a password for your existing account. Simply follow the instructions on the login page to get started.</p>",
+      "draft": false
+    },
+    {
+      "slug": "mfa-introduction",
+      "date": "2026-12-18",
+      "release": "1.21.0",
+      "category": "Security",
+      "title": "Introducing two-factor authentication",
+      "summary": "Add an extra layer of security to your account and help protect your research data.",
+      "html": "<p>The Data Manager is rolling out two-factor authentication to better protect your research data.</p><p>Setting it up is <strong>currently optional but will soon become mandatory</strong>. Head to <strong>Settings → Two-factor authentication</strong>, where you will be guided through setting up an authenticator app of your choice. Once set up, you will use a one-time code from your app alongside your password when signing in.</p><p>This change follows the heightened security awareness after the <a href=\"https://uni-tuebingen.de/en/facilities/zentrum-fuer-datenverarbeitung/it-security-incident/\">IT security incident at the University of Tübingen</a>.</p><p>For 2027, we are planning to introduce support for <strong>security keys and passkeys (FIDO2)</strong>. These offer stronger protection against phishing attacks, as they are tied to the website you are signing in to. Looking further ahead, we aim to introduce <strong>password-less authentication</strong>, allowing you to securely sign in without needing a password.</p>",
+      "draft": false
+    },
+    {
       "slug": "spike-published-without-a-release",
       "date": "2026-11-30",
       "release": "1.21",
@@ -39,6 +59,25 @@
       "draft": true
     },
     {
+      "slug": "project-pinning",
+      "date": "2026-10-08",
+      "release": "1.19.0",
+      "category": "Projects",
+      "title": "Pinning Projects",
+      "summary": "You can now pin up to six projects, so your favourite ones are just a click away.",
+      "html": "<p>Managing your favourite projects has never been easier! Pin up to six projects and they'll appear in a row above your project list. Filter or sort the list as much as you like, your pinned projects stay in view.</p><p>Want to pin a seventh project? Simply unpin one to make room for another.</p><p>Lost access to a pinned project? It stays pinned but is marked as <strong>“No access”</strong>. You can unpin it yourself whenever you like.</p>",
+      "draft": false
+    },
+    {
+      "slug": "user-groups",
+      "date": "2026-10-08",
+      "release": "1.19.0",
+      "category": "Collaboration",
+      "title": "Groups and Project Sharing",
+      "summary": "You can now share a project with organizational or custom-made groups.",
+      "draft": false
+    },
+    {
       "slug": "a-face-on-the-names",
       "date": "2026-10-03",
       "category": "Collaboration",
@@ -62,7 +101,8 @@
       "category": "Projects",
       "title": "Pin the projects you work on every day",
       "summary": "Six projects, one row, above the list. Pinning keeps the projects you are actually working on where you can reach them.",
-      "html": "<p>The project list has grown long enough that finding the same three projects every morning became work. A search you repeat daily is not a feature; it is a chore with a keyboard.</p><h2>Six projects, one row</h2><p>Pin up to six projects and they appear as a row above the list, most recently pinned first. The row is yours alone: a pin is a note to yourself, and it never grants or reveals a project you could not already open.</p><p>The row stays put while you search, sort or page the list below, so it works as a shelf rather than as part of the results.</p><h2>Pinning and unpinning</h2><p>Every project card has a menu in its top-right corner offering either <strong>Pin project</strong> or <strong>Unpin project</strong>, depending on what you have done. A pinned card also shows a small pin next to that menu. Each card in the pinned row carries the same menu, so a project can be taken off the shelf without hunting for it again.</p><p>A seventh pin is refused and says so: <em>&ldquo;You can pin up to 6 projects. Unpin one to pin another.&rdquo;</em> Nothing you pinned before is quietly dropped to make room.</p><h2>When a project moves out of reach</h2><p>If you lose access to a project you pinned, its card stays where it was and is marked <strong>No access</strong>, showing the code and title it had when you pinned it. It stays removable, so a project you can no longer open cannot hold one of your six places forever.</p><h2>Where to find it</h2><p>Open <strong>Projects</strong> and look above the list controls. If you have pinned nothing, the row is not there at all, and the page is exactly what it was before.</p>"
+      "html": "<p>The project list has grown long enough that finding the same three projects every morning became work. A search you repeat daily is not a feature; it is a chore with a keyboard.</p><h2>Six projects, one row</h2><p>Pin up to six projects and they appear as a row above the list, most recently pinned first. The row is yours alone: a pin is a note to yourself, and it never grants or reveals a project you could not already open.</p><p>The row stays put while you search, sort or page the list below, so it works as a shelf rather than as part of the results.</p><h2>Pinning and unpinning</h2><p>Every project card has a menu in its top-right corner offering either <strong>Pin project</strong> or <strong>Unpin project</strong>, depending on what you have done. A pinned card also shows a small pin next to that menu. Each card in the pinned row carries the same menu, so a project can be taken off the shelf without hunting for it again.</p><p>A seventh pin is refused and says so: <em>&ldquo;You can pin up to 6 projects. Unpin one to pin another.&rdquo;</em> Nothing you pinned before is quietly dropped to make room.</p><h2>When a project moves out of reach</h2><p>If you lose access to a project you pinned, its card stays where it was and is marked <strong>No access</strong>, showing the code and title it had when you pinned it. It stays removable, so a project you can no longer open cannot hold one of your six places forever.</p><h2>Where to find it</h2><p>Open <strong>Projects</strong> and look above the list controls. If you have pinned nothing, the row is not there at all, and the page is exactly what it was before.</p>",
+      "draft": true
     },
     {
       "slug": "sample-batch-upload",
